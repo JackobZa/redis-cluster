@@ -8,10 +8,10 @@ ENV HOME /root
 ENV DEBIAN_FRONTEND noninteractive
 
 # Install system dependencies
-RUN apt-get update -qq && \
-    apt-get install --no-install-recommends -yqq \
-      net-tools supervisor ruby rubygems locales gettext-base wget gcc make g++ build-essential libc6-dev tcl && \
-    apt-get clean -yqq
+#RUN apt-get update -qq && \
+ #   apt-get install --no-install-recommends -yqq \
+  #    net-tools supervisor ruby rubygems locales gettext-base wget gcc make g++ build-essential libc6-dev tcl && \
+   # apt-get clean -yqq
 
 # # Ensure UTF-8 lang and locale
 RUN locale-gen en_US.UTF-8
